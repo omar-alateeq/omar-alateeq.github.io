@@ -1,1 +1,15 @@
 :root{color-scheme:dark;--bg:#090f1c;--card:#111b2b;--line:#25364b;--text:#eaf1fa;--muted:#9baec6;--accent:#66dbd0}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#182d43,var(--bg) 65%);color:var(--text);font:16px/1.65 system-ui,sans-serif}main{max-width:620px;margin:auto;padding:36px 18px}main.wide{max-width:1000px}header,section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;margin-bottom:16px}.hero{text-align:center;padding:36px 24px}.avatar{display:grid;place-items:center;width:94px;height:94px;border-radius:50%;margin:0 auto 20px;background:#203d51;border:2px solid var(--accent);font-size:30px;font-weight:700}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:700;color:var(--accent)}h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:12px 0}h2{font-size:19px;margin:0 0 16px}h3{font-size:17px;margin:12px 0 4px}p{margin:8px 0 16px}.subtitle{font-size:19px;color:var(--accent)}.muted,footer{color:var(--muted)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.actions,.tags,nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.tags{justify-content:flex-start}.tags span{background:#1d2d40;padding:5px 12px;border-radius:99px;font-size:13px}button,.button{border:1px solid var(--accent);border-radius:10px;padding:10px 15px;font:inherit;cursor:pointer;color:var(--accent);background:transparent}.button{background:var(--accent);color:#092322;font-weight:650}.contact{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.contact:last-child{border:0}footer{text-align:center;font-size:13px;padding:14px}nav{justify-content:space-between;margin-bottom:20px}.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}article{padding:18px;border:1px solid var(--line);border-radius:14px;background:#0c1524}@media(max-width:480px){main{padding:18px 12px}header,section{padding:20px}.actions>*{width:100%}.contact{flex-direction:column;gap:2px}}
+.qr-box {
+  margin-top: 20px;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.qr-image {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0;
+}
